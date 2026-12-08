@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio Wina Natalia</title>
+<style>
+:root{--bg:#f5f7fc;--card:#fff;--txt:#172033;--muted:#65708a;--blue:#3659d9;--line:#e3e8f2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--txt);font:16px Arial,sans-serif;line-height:1.7}
+header{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);padding:14px 6%;display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:5}
+.logo{font-weight:bold;color:var(--blue);text-decoration:none;font-size:20px}nav{display:flex;gap:18px}nav a{color:var(--muted);text-decoration:none;font-size:14px}
+button,.btn{border:1px solid var(--line);background:var(--card);color:var(--txt);padding:9px 13px;border-radius:9px;cursor:pointer;text-decoration:none}
+#menu{display:none}.wrap{max-width:950px;width:90%;margin:auto}.section{padding:70px 0;scroll-margin-top:70px}
+.hero{min-height:430px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+small{color:var(--blue);font-weight:bold;letter-spacing:2px}h1{font-size:clamp(38px,7vw,68px);line-height:1.1;margin:15px 0}h1 span{color:var(--blue)}h2{font-size:34px;margin:8px 0 20px}p{color:var(--muted)}
+.actions{display:flex;gap:10px;flex-wrap:wrap}.primary{background:var(--blue);color:white}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.two{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:22px}.card h3{margin:8px 0}.tag{color:var(--blue);font-size:13px;font-weight:bold}
+.info p{margin:5px 0}.contact a{color:var(--blue);word-break:break-word}
+footer{border-top:1px solid var(--line);padding:22px 5%;display:flex;justify-content:space-between;flex-wrap:wrap}
+body.dark{--bg:#111827;--card:#1b2638;--txt:#edf2ff;--muted:#aab6cc;--blue:#91a7ff;--line:#303d52}
+@media(max-width:700px){header{flex-wrap:wrap}#menu{display:block;margin-left:auto}nav{display:none;order:4;width:100%;flex-direction:column;gap:8px}nav.open{display:flex}.two,.grid{grid-template-columns:1fr}.section{padding:52px 0}.hero{min-height:380px}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#beranda">wina.dev</a><button id="menu">☰ Menu</button><nav id="nav"><a href="#beranda">Beranda</a><a href="#tentang">Tentang Saya</a><a href="#keahlian">Keahlian</a><a href="#proyek">Proyek</a><a href="#kontak">Kontak</a></nav><button id="theme">☾ Tema</button></header>
+<main class="wrap">
+<section class="section hero" id="beranda"><small>SISWI XI RPL · SMK NEGERI 2 CIPATUJAH</small><h1>Halo, saya <span>Wina Natalia.</span></h1><p>Saya sedang belajar membuat website dan aplikasi. Saya tertarik dengan teknologi, desain web, dan pengembangan perangkat lunak.</p><div class="actions"><a class="btn primary" href="#proyek">Lihat Proyek</a><a class="btn" href="#kontak">Hubungi Saya</a></div></section>
+<section class="section" id="tentang"><small>KENALI SAYA</small><h2>Tentang Saya</h2><div class="two"><p>Saya siswi kelas XI Rekayasa Perangkat Lunak (RPL) di SMK Negeri 2 Cipatujah. Saya senang mempelajari cara membuat website, menyusun tampilan halaman, dan mencoba program sederhana. Saya ingin terus meningkatkan kemampuan untuk persiapan PKL.</p><div class="card info"><p><b>Sekolah:</b> SMK Negeri 2 Cipatujah</p><p><b>Kelas:</b> XI RPL</p><p><b>Bidang:</b> Rekayasa Perangkat Lunak</p><p><b>Minat:</b> Web dan pemrograman</p></div></div></section>
+<section class="section" id="keahlian"><small>YANG SEDANG SAYA PELAJARI</small><h2>Keahlian</h2><div class="grid"><article class="card"><h3>HTML</h3><p>Menyusun struktur halaman website.</p></article><article class="card"><h3>CSS</h3><p>Mengatur warna, tata letak, dan tampilan.</p></article><article class="card"><h3>JavaScript</h3><p>Membuat fitur website interaktif.</p></article></div></section>
+<section class="section" id="proyek"><small>HASIL LATIHAN</small><h2>Proyek Saya</h2><p>Contoh proyek latihan. Sesuaikan dengan karya yang benar-benar pernah kamu buat.</p><div class="grid"><article class="card"><span class="tag">HTML · CSS</span><h3>Website Portofolio</h3><p>Website untuk memperkenalkan profil dan keahlian.</p></article><article class="card"><span class="tag">HTML · JavaScript</span><h3>Aplikasi Kasir Toko Buah</h3><p>Latihan menampilkan daftar buah, harga, dan total belanja.</p></article><article class="card"><span class="tag">Java</span><h3>Kalkulator Sederhana</h3><p>Program latihan untuk perhitungan dasar.</p></article></div></section>
+<section class="section" id="kontak"><small>MARI TERHUBUNG</small><h2>Kontak</h2><div class="card contact"><p>Email: <a href="mailto:email-kamu@example.com">Ganti dengan email kamu</a></p><p>GitHub: <a href="https://github.com/">Tambahkan tautan profil GitHub kamu</a></p></div></section>
+</main>
+<footer><span>© <span id="year"></span> Wina Natalia · Pembelajaran RPL</span><a href="#beranda">Kembali ke atas ↑</a></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const nav=document.getElementById('nav'),menu=document.getElementById('menu');
+menu.addEventListener('click',()=>{nav.classList.toggle('open');menu.textContent=nav.classList.contains('open')?'✕ Tutup':'☰ Menu'});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('theme').addEventListener('click',()=>{document.body.classList.toggle('dark')});
+</script>
+</body></html>
+ index. html
